@@ -183,17 +183,13 @@
         var btn = el('button', 'med-share'); btn.type = 'button';
         btn.innerHTML = ICONO + '<span>Compartir</span>';
         btn.addEventListener('click', function(){
+          // Copia solo el link, listo para pegar donde quieras.
           var url = linkDe(m);
-          var texto = '🧘 ' + m.titulo + ' · meditación de Activismo Sagrado (' + m.duracion + ' min)';
           enviar(m.slug, 'compartir');
           if (window.asTrack) asTrack('compartir_meditacion', { meditacion: m.slug });
-          if (navigator.share){
-            navigator.share({ title: m.titulo, text: texto, url: url }).catch(function(){});
-          } else {
-            var listo = function(){ btn.classList.add('ok'); btn.querySelector('span').textContent = 'Link copiado'; setTimeout(function(){ btn.classList.remove('ok'); btn.querySelector('span').textContent = 'Compartir'; }, 2200); };
-            if (navigator.clipboard) navigator.clipboard.writeText(texto + ' ' + url).then(listo, function(){ prompt('Copiá el link:', url); });
-            else prompt('Copiá el link:', url);
-          }
+          var listo = function(){ btn.classList.add('ok'); btn.querySelector('span').textContent = 'Link copiado'; setTimeout(function(){ btn.classList.remove('ok'); btn.querySelector('span').textContent = 'Compartir'; }, 2200); };
+          if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(listo, function(){ prompt('Copiá el link:', url); });
+          else prompt('Copiá el link:', url);
         });
         acciones.appendChild(btn);
         card.appendChild(acciones);
