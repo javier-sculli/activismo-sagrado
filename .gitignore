@@ -3,3 +3,6 @@ node_modules/
 .claude/
 .DS_Store
 .vercel
+
+# audios de meditaciones: viven en Supabase Storage (bucket meditaciones); la copia local es solo para probar
+public/media/meditaciones/audio/

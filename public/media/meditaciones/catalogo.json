@@ -1,0 +1,295 @@
+{
+ "audioBase": "https://sxpogvzxqiltjeymyflk.supabase.co/storage/v1/object/public/meditaciones/",
+ "meditaciones": [
+  {
+   "fecha": "2026-11-02",
+   "slug": "morir-para-renacer",
+   "titulo": "Morir para renacer",
+   "descripcion": "En los días de muertos, una meditación sobre los ciclos. Dicen que hay tres muertes, y la última es el olvido. La muerte es un paso necesario para renacer, como la oruga que entra al capullo. Después del ritual de gratitud, te imaginás como una luz que llegó a este cuerpo, y notás que morís y nacés en cada respiración. La vida es una escuela de desapego. Si perdiste a alguien, podés traerlo a este espacio.",
+   "paraCuando": "En un cierre de etapa o en un duelo",
+   "trabaja": "ciclos, desapego, duelo",
+   "duracion": "18:23",
+   "audio": "2026-11-02.mp3"
+  },
+  {
+   "fecha": "2026-10-26",
+   "slug": "micelio",
+   "titulo": "Micelio",
+   "descripcion": "Debajo de la tierra hay una red de hongos que conecta a los árboles: así una madre le manda energía a un árbol hijo a kilómetros. Con esa imagen, la meditación te conecta con la red que te dio la vida (diez generaciones, miles de personas) y con los que están cerca hoy, vecinos y árboles incluidos. Desde ahí, amor incondicional: amar lo que es sin querer cambiarlo, empezando por vos. Cierra con el cielo, que está en un abrazo o en un desayuno.",
+   "paraCuando": "Cuando te sentís aislado o aislada",
+   "trabaja": "conexión, amor incondicional, pertenencia",
+   "duracion": "21:11",
+   "audio": "2026-10-26.mp3"
+  },
+  {
+   "fecha": "2026-10-05",
+   "slug": "enamorarte-de-vos",
+   "titulo": "Enamorarte de vos",
+   "descripcion": "Una meditación de amor propio. Arranca con un ritual de gratitud: frotás las manos, las llevás al corazón y mirás a alguien o algo que te hace agradecer hasta que la gratitud se queda sola, sin objeto. Esa energía se vuelve un anillo de luz que se expande por el cuerpo. Te invita a amar tu historia y tus heridas, a dejar que lo que te rompe te rompa: el corazón no se rompe, se expande. Cierra en el tercer ojo, la intuición.",
+   "paraCuando": "Cuando estás atravesando algo que te rompe",
+   "trabaja": "amor propio, gratitud, intuición",
+   "duracion": "17:07",
+   "audio": "2026-10-05.mp3"
+  },
+  {
+   "fecha": "2026-09-28",
+   "slug": "habitar-el-dolor",
+   "titulo": "Habitar el dolor",
+   "descripcion": "Una meditación para cuando algo duele. Soltás el personaje que sostenés todo el día y entrás en aceptación de quien sos hoy. Te invita a mirar tus dolores con honra, sabiendo que estuvieron ahí para tu crecimiento, como la oruga en el capullo. Construir un nuevo mundo empieza por habitar el dolor, sin anestesiarlo. Recordás a quienes partieron como parte de la trama y cerrás en una ronda: no estás sola, no estás solo.",
+   "paraCuando": "En un duelo o en un momento de dolor",
+   "trabaja": "duelo, aceptación, transformación",
+   "duracion": "17:48",
+   "audio": "2026-09-28.mp3"
+  },
+  {
+   "fecha": "2026-09-14",
+   "slug": "el-universo-adentro",
+   "titulo": "El universo adentro",
+   "descripcion": "Una mano en el pecho, otra en el estómago, y una sonrisa suave para aceptar lo que es. Registrás el cuarto en el que estás, la casa, las calles, los árboles, y te imaginás que todo eso está adentro tuyo. La vida es un río que te lleva igual; lo único que podés manifestar es tu propio estado de ser. Termina con un sol en el pecho que crece con cada respiración y con el amor que, cuanto más das, más se multiplica.",
+   "paraCuando": "Cuando estás peleando con lo que te pasa",
+   "trabaja": "aceptación, plenitud, amor",
+   "duracion": "16:37",
+   "audio": "2026-09-14.mp3"
+  },
+  {
+   "fecha": "2026-09-07",
+   "slug": "portal-de-gratitud",
+   "titulo": "Portal de gratitud",
+   "descripcion": "Un círculo en el pecho que se abre con cada inhalación: primero un portal de gratitud y después de suficiencia. Quien sos ya es suficiente y no necesitás validación para ser. La luz se expande por todo el cuerpo y aparece una imagen: sé como el agua, no como el envase. Agradecés a tus manos y te alineás con tu propia coherencia. Cierra con una invitación: mandarle hoy un mensaje de agradecimiento a alguien.",
+   "paraCuando": "Un lunes a la mañana",
+   "trabaja": "gratitud, suficiencia, coherencia",
+   "duracion": "14:44",
+   "audio": "2026-09-07.mp3"
+  },
+  {
+   "fecha": "2026-08-31",
+   "slug": "antenas",
+   "titulo": "Antenas",
+   "descripcion": "Meditar es recordar que estamos todos conectados, con las personas que conocemos y con las que no. La meditación enciende la glándula pineal, el punto que nos conecta con algo más grande, y propone pensarnos como antenas: recibimos una señal y la irradiamos, como con la respiración. Te recuerda detenerte en lo simple, una flor, una nube, una mirada, y que la mejor forma de contagiar es vivir con tu propia coherencia.",
+   "paraCuando": "Cuando te sentís desconectado o desconectada",
+   "trabaja": "conexión, coherencia, gratitud",
+   "duracion": "17:20",
+   "audio": "2026-08-31.mp3"
+  },
+  {
+   "fecha": "2026-08-24",
+   "slug": "paciencia",
+   "titulo": "Paciencia",
+   "descripcion": "La paciencia, la ciencia de la paz. En lo sutil todo es presente, pero acá en la tierra las cosas llevan su tiempo. La meditación propone que no existe la espera: el momento en que esperás es justamente lo que te toca vivir. Hace un escaneo suave del cuerpo y te lleva a un estado de entrega. Cierra con autocompasión, como si te pusieras vos misma o vos mismo una frazadita en la espalda: vamos bien.",
+   "paraCuando": "Cuando algo no llega y te gana la ansiedad",
+   "trabaja": "paciencia, presencia, autocompasión",
+   "duracion": "18:08",
+   "audio": "2026-08-24.mp3"
+  },
+  {
+   "fecha": "2026-08-17",
+   "slug": "elegir-desde-el-corazon",
+   "titulo": "Elegir desde el corazón",
+   "descripcion": "Una respiración larga, con una retención al final, y después un viaje para sentir el cuerpo desde adentro: el pecho que se expande, la pelvis, la sangre, la vida que te sostiene. Te das cuenta de que estás en intercambio constante con el mundo, por el aire y por el agua. Traés una decisión o una conversación al corazón y la mirás desde la presencia, para elegir en vez de reaccionar.",
+   "paraCuando": "Antes de una decisión o de una conversación importante",
+   "trabaja": "presencia, decisión consciente, cuerpo",
+   "duracion": "16:54",
+   "audio": "2026-08-17.mp3"
+  },
+  {
+   "fecha": "2026-08-10",
+   "slug": "de-la-tierra-a-lo-sutil",
+   "titulo": "De la tierra a lo sutil",
+   "descripcion": "Empieza con una respiración de cuatro, dos y seis tiempos. Después la energía sube desde los pies, pasa por la pelvis, el corazón y el tercer ojo hasta un punto quince centímetros por encima de la cabeza, donde sentís que no estás sola ni solo. Y vuelve a bajar, al vientre y a la tierra, para plantar una intención: una pequeña acción que puedas ofrecerle al mundo hoy.",
+   "paraCuando": "Para arrancar el día con algo concreto para hacer",
+   "trabaja": "energía, intención, acción",
+   "duracion": "15:07",
+   "audio": "2026-08-10.mp3"
+  },
+  {
+   "fecha": "2026-08-03",
+   "slug": "raiz-semilla-arbol",
+   "titulo": "Raíz, semilla y árbol",
+   "descripcion": "Tu corazón es una semilla, tus pies son raíces, tu columna el tronco y tu cabeza la copa. Te convertís en un árbol en medio de un campo, conectado por debajo con todos los demás a través del micelio. Le entregás a la tierra lo que necesita sostén, le agradecés y le pedís perdón. Una meditación para recordar que no vivimos en la naturaleza: somos naturaleza.",
+   "paraCuando": "Cuando necesitás sentirte sostenida o sostenido",
+   "trabaja": "arraigo, conexión con la tierra, gratitud",
+   "duracion": "14:59",
+   "audio": "2026-08-03.mp3"
+  },
+  {
+   "fecha": "2026-07-27",
+   "slug": "los-mensajes",
+   "titulo": "Los mensajes",
+   "descripcion": "Arranca tomando control del diafragma y después soltándolo, para observar que el cuerpo sabe respirar solo. Desde esa confianza en el cuerpo, la meditación habla de confiar en la vida: escuchar lo que dicen los árboles, los carteles, las personas y las casualidades, y cruzarlo con tu intuición. Cuando no hay claridad, no hace falta decidir. Cierra con un fuego en el pecho y una lista de cinco cosas que agradecés.",
+   "paraCuando": "Cuando estás en un laberinto y no sabés para dónde ir",
+   "trabaja": "intuición, confianza, gratitud",
+   "duracion": "19:13",
+   "audio": "2026-07-27.mp3"
+  },
+  {
+   "fecha": "2026-07-20",
+   "slug": "la-paz-es-el-camino",
+   "titulo": "La paz es el camino",
+   "descripcion": "Una caminata imaginaria por un bosque de montaña, consciente de cada paso, del olor y de la luz entre las ramas. Así como caminás ahí podés caminar la vida. De vuelta en tu cuerpo, aparece la idea de que quien sos es suficiente y una frase de Gandhi: no hay camino para la paz, la paz es el camino. Termina conectando con tu fuerza para abrir conversaciones y darle forma al amor.",
+   "paraCuando": "Cuando sentís que vas a estar en paz recién cuando algo se resuelva",
+   "trabaja": "presencia, paz, poder personal",
+   "duracion": "15:12",
+   "audio": "2026-07-20.mp3"
+  },
+  {
+   "fecha": "2026-07-13",
+   "slug": "atencion-y-amor",
+   "titulo": "Atención y amor",
+   "descripcion": "Un juego: prestarle atención a tu atención. La llevás a los dedos de los pies, a las rodillas, a la habitación, a lo que te genera gratitud y a lo que te desafía. Quizás la atención es lo único que realmente nos pertenece. Después te entregás como un cuerpo de luz que cae en cámara lenta, confiando. Cierra con el campo del corazón y una pregunta: ¿cuál es tu forma de expresar el amor?",
+   "paraCuando": "Cuando estás disperso o dispersa",
+   "trabaja": "atención, entrega, amor",
+   "duracion": "16:46",
+   "audio": "2026-07-13.mp3"
+  },
+  {
+   "fecha": "2026-07-06",
+   "slug": "lo-que-sabe-el-cuerpo",
+   "titulo": "Lo que sabe el cuerpo",
+   "descripcion": "Una respiración cuadrada (inhalar en cuatro, retener en dos, exhalar en seis) para calmar el sistema nervioso y después un escaneo completo del cuerpo, de los pies a la cabeza. La propuesta es entregarle al cuerpo una pregunta que venís pensando hace tiempo y dejar que responda con sensaciones, no con palabras. La mente responde rápido; el cuerpo tarda más, pero responde con más verdad.",
+   "paraCuando": "Cuando tenés una decisión dando vueltas",
+   "trabaja": "escucha corporal, intuición, calma",
+   "duracion": "17:37",
+   "audio": "2026-07-06.mp3"
+  },
+  {
+   "fecha": "2026-06-29",
+   "slug": "confio-poema",
+   "titulo": "Confío (poema)",
+   "descripcion": "Un recorrido lento por el cuerpo, de los pies a las raíces y de la columna al cuello, para soltar la mochila. Llega al pecho con la idea de que quien sos es suficiente y de que somos el agua de un río en movimiento. Mira con compasión las versiones que fuiste y con confianza las que vendrán. En el centro, la lectura de un poema propio, 'Confío'. Cierra sintiendo la tierra que te sostiene.",
+   "paraCuando": "Cuando te cuesta soltar el control",
+   "trabaja": "confianza, compasión, suficiencia",
+   "duracion": "18:06",
+   "audio": "2026-06-29.mp3"
+  },
+  {
+   "fecha": "2026-06-22",
+   "slug": "confio",
+   "titulo": "Confío",
+   "descripcion": "Una meditación para entrar en paz aceptando lo que es: puedo estar en paz triste, puedo estar en paz enojado. Enciende la glándula pineal, el punto que nos conecta con el todo, y mira tu vida desde esa altura: un alma que vino a evolucionar. Desde ahí repite 'confío', incluso cuando el camino tiene niebla. Suma la fuerza de la red y de una ronda imaginaria tomados de las manos.",
+   "paraCuando": "Cuando algo te desafía y no le encontrás sentido",
+   "trabaja": "aceptación, confianza, pertenencia",
+   "duracion": "15:16",
+   "audio": "2026-06-22.mp3"
+  },
+  {
+   "fecha": "2026-06-15",
+   "slug": "bosque-de-invierno",
+   "titulo": "Bosque de invierno",
+   "descripcion": "Un viaje a un bosque al final del otoño. Los árboles están desnudos pero vivos: algo se mueve por debajo, en la raíz. Te pregunta qué estás cobijando vos en este invierno y te invita a darte un abrazo, literal. Somos naturaleza, no florecemos todo el tiempo, y reposar también es parte de crecer. Termina con una palabra o una frase que te quieras repetir en los próximos meses.",
+   "paraCuando": "En invierno, o en una etapa de bajar el ritmo",
+   "trabaja": "ciclos, descanso, autocuidado",
+   "duracion": "15:59",
+   "audio": "2026-06-15.mp3"
+  },
+  {
+   "fecha": "2026-06-08",
+   "slug": "la-rama-o-las-alas",
+   "titulo": "¿La rama o las alas?",
+   "descripcion": "Arranca con un cuento: un pájaro posado en una rama seca, al borde de un precipicio, sin miedo. ¿En qué confía, en la rama o en sus alas? Muchas veces ponemos la seguridad en la rama (el trabajo, la economía, un vínculo). La meditación te lleva a encender una luz en el pecho, a dejar que el amor te atraviese y a llevarlo a tus ojos, porque el poder personal tiene que ver con cómo elegís mirar. Al final te imaginás volando.",
+   "paraCuando": "Frente a la incertidumbre, o cuando se cae algo que te sostenía",
+   "trabaja": "poder personal, confianza, amor propio",
+   "duracion": "18:34",
+   "audio": "2026-06-08.mp3"
+  },
+  {
+   "fecha": "2026-05-25",
+   "slug": "sentir-todo",
+   "titulo": "Sentir todo",
+   "descripcion": "Una meditación sobre la autocompasión y el permiso de sentir. Registrás el corazón como puente entre tu parte divina y tu parte humana y encendés ahí una llamita de compasión: la voz que sostiene a tu mente exigente y te ayuda a levantarte cuando te caés. Te invita a sacarte la anestesia y sentir todo, a elegir una emoción, la que sea, y vivirla en paz, mirándola desde la conciencia que observa. Cierra en la red: no estás sola, no estás solo, y cada vínculo te ayuda a reconocerte.",
+   "paraCuando": "En una semana difícil, o cuando te estás exigiendo de más",
+   "trabaja": "autocompasión, aceptación, vínculos",
+   "duracion": "18:03",
+   "audio": "2026-05-25.mp3"
+  },
+  {
+   "fecha": "2026-05-11",
+   "slug": "ser-canal",
+   "titulo": "Ser canal",
+   "descripcion": "Una meditación para empezar el día recibiendo la vida y dejándola pasar a través tuyo. Ser canal es eso: recibir una energía y entregarla. Te propone salir por un rato del modo supervivencia de la mente, que solo quiere protegerte, y entrar en un estado creativo y presente. Nos imaginamos en una ronda sin tiempo ni espacio, respirando como un solo pulmón, para recordar que no estás sola ni solo. Elegís ser una luz que atraviesa la tormenta, llevás la respiración a donde haya tensión y cerrás conectando con la gratitud y con tu intención para el día.",
+   "paraCuando": "A la mañana, antes de arrancar el día, o cuando sientas que estás en modo alerta",
+   "trabaja": "presencia, sensación de pertenencia, gratitud, intención",
+   "duracion": "18:03",
+   "audio": "2026-05-11.mp3"
+  },
+  {
+   "fecha": "2026-05-04",
+   "slug": "otonar",
+   "titulo": "Otoñar",
+   "descripcion": "Una práctica para soltar, como los árboles en otoño. Guiada por Demi, propone una de las meditaciones más simples y antiguas: llevar toda la atención a la punta de la nariz, sentir el aire frío que entra y el tibio que sale. Cada vez que la mente se va, le agradecés al pensamiento y volvés. El ritmo se hace más lento y desde esa calma aparece qué querés dejar caer en esta estación.",
+   "paraCuando": "En otoño, o cuando la cabeza no para",
+   "trabaja": "atención, calma, soltar",
+   "duracion": "22:10",
+   "audio": "2026-05-04.mp3"
+  },
+  {
+   "fecha": "2026-04-27",
+   "slug": "el-espacio-entre",
+   "titulo": "El espacio entre",
+   "descripcion": "Una meditación de registro fino del cuerpo y del vacío. Tomás conciencia de los hombros y del espacio entre los hombros y el techo, de las orejas y del espacio entre una y otra, de la garganta por dentro. Hay más vacío que materia. Después aparecen tus manos y todo lo que creaste con ellas, desde la plastilina hasta hoy, para conectar con la frase 'yo soy capaz'.",
+   "paraCuando": "Cuando te sentís lleno de ruido o dudás de tu capacidad",
+   "trabaja": "presencia, intuición, confianza en lo que podés crear",
+   "duracion": "17:07",
+   "audio": "2026-04-27.mp3"
+  },
+  {
+   "fecha": "2026-04-20",
+   "slug": "ritual-de-gratitud",
+   "titulo": "Ritual de gratitud",
+   "descripcion": "Una meditación sobre honrar la vida. Vinimos a sentir, y todo lo que queremos crear en realidad busca una emoción. Te propone un pequeño ritual para encender la gratitud en el cuerpo: traés imágenes de personas, proyectos o cosas de hoy que te la despiertan, sonreís, abrís el pecho y dejás que se expanda. También mira el vínculo con el trabajo y el dinero desde ese lugar. Termina eligiendo dónde querés poner tu energía esta semana.",
+   "paraCuando": "Un lunes a la mañana, antes de entrar a trabajar",
+   "trabaja": "gratitud, emociones, vínculo con el trabajo y el dinero",
+   "duracion": "19:01",
+   "audio": "2026-04-20.mp3"
+  },
+  {
+   "fecha": "2026-04-13",
+   "slug": "aguas-internas",
+   "titulo": "Aguas internas",
+   "descripcion": "El agua que hoy circula por tu cuerpo hace tres meses era río, hace diez años era mar o un pedacito de glaciar. Con esa imagen te recuerda que sos parte del planeta. Después lleva la atención al corazón y a las emociones como un río: si nadás adentro, la emoción te toma; cuando meditás, podés mirarla desde la orilla. Cierra con la intención para el día y la idea de que vale la pena estar vivos.",
+   "paraCuando": "Cuando una emoción te está arrastrando",
+   "trabaja": "emociones, observación, conexión con la naturaleza",
+   "duracion": "16:44",
+   "audio": "2026-04-13.mp3"
+  },
+  {
+   "fecha": "2026-04-06",
+   "slug": "gotas-y-oceano",
+   "titulo": "Gotas y océano",
+   "descripcion": "Una meditación sobre la unidad. El pulso de tu corazón emite una señal que te conecta con todo lo que te rodea. Desde ahí aparece la pregunta de cómo querés habitar este día, tu cuerpo y tus vínculos. La imagen central: nos vemos como gotas separadas, pero de lejos somos una nube o un océano. Lo que hacés desde tu pequeño punto transforma al de al lado, y por eso la soledad es una ilusión.",
+   "paraCuando": "Para empezar la semana, o cuando te sentís sola o solo",
+   "trabaja": "unidad, pertenencia, emociones (las aguas internas)",
+   "duracion": "15:15",
+   "audio": "2026-04-06.mp3"
+  },
+  {
+   "fecha": "2026-03-02",
+   "slug": "respiracion-alterna",
+   "titulo": "Respiración alterna y mente en calma",
+   "descripcion": "Empieza con nadi shodhana, la respiración alterna: tapás una fosa nasal, inhalás por la otra y cambiás, guiado paso a paso hasta encontrar tu propio ritmo. Es una práctica que ordena el ritmo cardíaco y te devuelve al eje. Después te quedás meditando: entregás el peso al asiento, dejás pasar los pensamientos como nubes y soltás todo esfuerzo. Termina con tu intención para el día.",
+   "paraCuando": "Cuando estás acelerado o ansiosa y necesitás bajar un cambio antes de arrancar",
+   "trabaja": "respiración consciente, calma, foco",
+   "duracion": "15:34",
+   "audio": "2026-03-02.mp3"
+  },
+  {
+   "fecha": "2026-02-23",
+   "slug": "viaje-de-luz",
+   "titulo": "Viaje de luz",
+   "descripcion": "Una visualización para recordar que la vida es un viaje. Te rodeás de un campo de luz blanca y empezás a moverte como una estrella entre soles, planetas y galaxias, hasta que aparece un planeta lleno de agua y algo adentro tuyo dice: hacia acá iba. La luz baja a un continente, a un país, a tu casa y entra en tu corazón. Desde ahí trabaja la frecuencia que emitís y el poder creador de cada intención.",
+   "paraCuando": "Cuando necesitás confianza en el rumbo aunque no lo veas claro",
+   "trabaja": "fe, confianza, frecuencia, intención",
+   "duracion": "14:19",
+   "audio": "2026-02-23.mp3"
+  },
+  {
+   "fecha": "2026-02-16",
+   "slug": "tus-versiones",
+   "titulo": "Tus versiones",
+   "descripcion": "Una meditación para tomar distancia de quien creés que sos. Arranca sintiendo la red: no estás meditando sola ni solo, aunque no compartamos una sala. Recorre la raíz, el corazón y la parte alta de la cabeza como un mismo flujo de energía. Después ponés adelante tuyo tus distintas versiones (la niña o el niño que fuiste, la versión adolescente, la que se entusiasma con un proyecto) para mirarlas sin quedarte pegada a ninguna. Cierra sonriéndole al día.",
+   "paraCuando": "Cuando te sentís atrapado en un rol o en una sola forma de verte",
+   "trabaja": "desidentificación, mirada compasiva, conexión con la red",
+   "duracion": "16:16",
+   "audio": "2026-02-16.mp3"
+  }
+ ]
+}
