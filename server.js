@@ -439,6 +439,47 @@ app.get('/api/admin/enrollments', async (req, res) => {
   res.json({ enrollments: data || [] });
 });
 
+// --- Meditaciones: registro de reproducciones (público, sin cuenta) ---
+//   La página /meditaciones manda un evento por play y por avance (25/50/90/fin).
+//   Solo se aceptan slugs del catálogo y eventos conocidos; el resto se descarta.
+const MED_CATALOGO = (() => {
+  try { return require('./public/media/meditaciones/catalogo.json').meditaciones.map(m => m.slug); }
+  catch (e) { return []; }
+})();
+const MED_EVENTOS = ['play', '25', '50', '90', 'fin'];
+const corto = (v, n) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, n) : null);
+
+app.post('/api/meditacion-evento', express.json({ type: '*/*', limit: '2kb' }), async (req, res) => {
+  const b = req.body || {};
+  if (!MED_CATALOGO.includes(b.slug) || !MED_EVENTOS.includes(b.evento)) return res.status(400).json({ ok: false });
+  if (!supabase) return res.status(204).end();
+  const { error } = await supabase.from('meditacion_eventos').insert({
+    slug: b.slug,
+    evento: b.evento,
+    visitor_id: corto(b.visitor, 64),
+    fuente: corto(b.fuente, 80),
+    dispositivo: /mobi|android|iphone/i.test(req.get('user-agent') || '') ? 'celular' : 'compu',
+  });
+  if (error) console.error('meditacion-evento:', error.message);
+  res.status(204).end();
+});
+
+// --- Panel admin: reproducciones de meditaciones ---
+app.get('/api/admin/meditaciones', async (req, res) => {
+  if (!ADMIN_PASSWORD) return res.status(503).json({ error: 'panel no configurado' });
+  const key = req.get('x-admin-key') || req.query.key;
+  if (key !== ADMIN_PASSWORD) return res.status(401).json({ error: 'no autorizado' });
+  if (!supabase) return res.status(500).json({ error: 'sin supabase' });
+
+  const { data, error } = await supabase
+    .from('meditacion_eventos')
+    .select('created_at,slug,evento,visitor_id,fuente,dispositivo')
+    .order('created_at', { ascending: false })
+    .limit(20000);
+  if (error) return res.status(500).json({ error: error.message });
+  res.json({ eventos: data || [] });
+});
+
 // --- Health check ---
 app.get('/api/health', (req, res) => {
   res.json({ ok: true, supabase: !!supabase, mp: !!MP_ACCESS_TOKEN, simulate: !!SIMULATE_SECRET, admin: !!ADMIN_PASSWORD });

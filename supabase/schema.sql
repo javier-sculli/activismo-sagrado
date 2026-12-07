@@ -73,3 +73,27 @@ create index if not exists taller_signups_workshop_idx on public.taller_signups 
 -- Los inserts y updates los hace únicamente el servidor con la
 -- service_role key (endpoints /api/taller-signup y el webhook de MP).
 alter table public.taller_signups enable row level security;
+
+-- ============================================================
+-- Meditaciones: registro de reproducciones de /meditaciones
+-- Cada fila es un evento de un audio: 'play' (arrancó), '25', '50', '90' (llegó a ese %)
+-- y 'fin' (terminó). visitor_id es un id anónimo que vive en el navegador de quien escucha
+-- (sirve para contar oyentes únicos; no identifica a la persona). fuente sale de ?utm_source
+-- o ?ref del link (ej. whatsapp) o del referrer.
+-- Solo escribe y lee el servidor con la service_role key.
+-- ============================================================
+
+create table if not exists public.meditacion_eventos (
+  id          bigint generated always as identity primary key,
+  created_at  timestamptz not null default now(),
+  slug        text not null,
+  evento      text not null check (evento in ('play','25','50','90','fin')),
+  visitor_id  text,
+  fuente      text,
+  dispositivo text
+);
+
+create index if not exists meditacion_eventos_created_idx on public.meditacion_eventos (created_at desc);
+create index if not exists meditacion_eventos_slug_idx on public.meditacion_eventos (slug);
+
+alter table public.meditacion_eventos enable row level security;
