@@ -6,7 +6,13 @@
 <meta name="description" content="Las meditaciones de los lunes de Activismo Sagrado, para escuchar cuando quieras.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Activismo Sagrado">
+<meta property="og:title" content="Meditaciones de Activismo Sagrado">
+<meta property="og:description" content="Las meditaciones de los lunes de Activismo Sagrado, para escuchar cuando quieras.">
+<meta property="og:url" content="https://www.activismosagrado.org/meditaciones">
+<meta property="og:image" content="https://www.activismosagrado.org/assets/905113d2-5017-4edc-8d6e-e16f390ff2d0.png">
 <script src="/analytics.js"></script>
 <style>
   .med-hero{ padding: 72px 0 40px; text-align:center; }
@@ -52,6 +58,24 @@
   .med summary::after{ content:" +"; }
   .med details[open] summary::after{ content:" –"; }
 
+.med-actions{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; align-items:center; }
+  .med-share{
+    display:inline-flex; align-items:center; gap:8px; cursor:pointer;
+    background:#FFE583; color:#2E1019; border:none; border-radius:999px;
+    padding:9px 16px; font-weight:700; font-size:13px; letter-spacing:.04em; text-transform:uppercase;
+    font-family:inherit; transition: transform .15s, background .15s;
+  }
+  .med-share:hover{ background:#FFD24D; transform: translateY(-1px); }
+  .med-share svg{ width:16px; height:16px; }
+  .med-share.ok{ background: var(--teal); color: var(--cream); }
+  .med h2 a{ color:inherit; text-decoration:none; }
+  .med h2 a:hover{ text-decoration:underline; text-underline-offset:4px; }
+  .med-pendiente{ display:inline-block; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; background:var(--coral); color:var(--cream); padding:4px 10px; border-radius:999px; margin-bottom:10px; }
+  .med-volver{ display:inline-block; margin-top:6px; font-weight:600; font-size:15px; opacity:.9; }
+  .med-banner{ background: rgba(46,16,25,.55); border:1px dashed rgba(255,252,238,.5); border-radius:14px; padding:12px 16px; font-size:14px; }
+  .med-single .med{ padding: 30px 30px 28px; }
+  .med-single .med details{ display:block; }
+
   @media (max-width: 640px){
     .shell{ padding: 0 16px; }
     .med{ padding: 22px 18px 20px; }
@@ -63,7 +87,7 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="/" class="nav-brand">
-        <img src="assets/905113d2-5017-4edc-8d6e-e16f390ff2d0.png" alt="AS" class="nav-logo">
+        <img src="/assets/905113d2-5017-4edc-8d6e-e16f390ff2d0.png" alt="AS" class="nav-logo">
         <span class="wordmark">Activismo Sagrado</span>
       </a>
     </div>
@@ -93,59 +117,115 @@
   <script>
     (function(){
       var lista = document.getElementById('lista');
+      var SITIO = 'https://www.activismosagrado.org';
       // Id anónimo del navegador, para contar oyentes únicos (no identifica a la persona).
       var VISITOR = '';
       try {
         VISITOR = localStorage.getItem('as_visitor') || '';
         if (!VISITOR){ VISITOR = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Math.random()).slice(2); localStorage.setItem('as_visitor', VISITOR); }
       } catch (e) {}
-      // De dónde vino: ?utm_source=whatsapp o ?ref=..., si no el sitio que lo mandó.
       var qs = new URLSearchParams(location.search);
+      // De dónde vino: ?utm_source=whatsapp o ?ref=..., si no el sitio que lo mandó.
       var FUENTE = qs.get('utm_source') || qs.get('ref') || '';
       if (!FUENTE && document.referrer){ try { var h = new URL(document.referrer).hostname; if (h !== location.hostname) FUENTE = h; } catch (e) {} }
+      // Modo equipo: ?equipo=1 muestra también las que todavía no están aprobadas.
+      var EQUIPO = qs.get('equipo') === '1';
+      // Vista de una sola: /meditaciones/<slug>
+      var partes = location.pathname.replace(/\/+$/, '').split('/');
+      var SOLO = partes[1] === 'meditaciones' && partes[2] ? decodeURIComponent(partes[2]) : '';
+
       function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
-      fetch('/media/meditaciones/catalogo.json').then(function(r){ return r.json(); }).then(function(cat){
-        cat.meditaciones.forEach(function(m){
-          var card = el('article', 'med'); card.id = m.slug;
-          var top = el('div', 'med-top');
-          top.appendChild(el('h2', '', m.titulo));
-          top.appendChild(el('span', 'med-dur', m.duracion + ' min'));
-          card.appendChild(top);
-          card.appendChild(el('div', 'med-tags', m.trabaja));
-          card.appendChild(el('p', 'cuando', m.paraCuando));
-          var audio = el('audio'); audio.controls = true; audio.preload = 'none';
-          audio.src = cat.audioBase + m.audio;
-          var enviados = {};
-          function registrar(ev){
-            if (enviados[ev]) return; enviados[ev] = true;
-            var body = JSON.stringify({ slug: m.slug, evento: ev, visitor: VISITOR, fuente: FUENTE });
-            try {
-              if (!(navigator.sendBeacon && navigator.sendBeacon('/api/meditacion-evento', body)))
-                fetch('/api/meditacion-evento', { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'application/json' } });
-            } catch (e) {}
-            if (window.asTrack) asTrack(ev === 'play' ? 'play_meditacion' : 'avance_meditacion', { meditacion: m.slug, avance: ev });
-          }
-          audio.addEventListener('play', function(){
-            document.querySelectorAll('audio').forEach(function(a){ if (a !== audio) a.pause(); });
-            registrar('play');
-          });
-          audio.addEventListener('timeupdate', function(){
-            if (!audio.duration) return;
-            var p = audio.currentTime / audio.duration;
-            if (p >= 0.25) registrar('25');
-            if (p >= 0.5) registrar('50');
-            if (p >= 0.9) registrar('90');
-          });
-          audio.addEventListener('ended', function(){ registrar('fin'); });
-          card.appendChild(audio);
-          var det = el('details');
-          det.appendChild(el('summary', '', 'De qué se trata'));
-          det.appendChild(el('p', '', m.descripcion));
-          card.appendChild(det);
-          lista.appendChild(card);
+      function enviar(slug, ev){
+        var body = JSON.stringify({ slug: slug, evento: ev, visitor: VISITOR, fuente: FUENTE });
+        try {
+          if (!(navigator.sendBeacon && navigator.sendBeacon('/api/meditacion-evento', body)))
+            fetch('/api/meditacion-evento', { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'application/json' } });
+        } catch (e) {}
+      }
+      function linkDe(m){ return SITIO + '/meditaciones/' + m.slug + '?utm_source=compartido' + (m.aprobada ? '' : '&equipo=1'); }
+      var ICONO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
+
+      function tarjeta(m, cat){
+        var card = el('article', 'med'); card.id = m.slug;
+        if (!m.aprobada) card.appendChild(el('span', 'med-pendiente', 'Sin aprobar · solo equipo'));
+        var top = el('div', 'med-top');
+        var h2 = el('h2'); var a = el('a', '', m.titulo);
+        a.href = '/meditaciones/' + m.slug + (EQUIPO ? '?equipo=1' : '');
+        h2.appendChild(a); top.appendChild(h2);
+        top.appendChild(el('span', 'med-dur', m.duracion + ' min'));
+        card.appendChild(top);
+        card.appendChild(el('div', 'med-tags', m.trabaja));
+        card.appendChild(el('p', 'cuando', m.paraCuando));
+
+        var audio = el('audio'); audio.controls = true; audio.preload = 'none';
+        audio.src = cat.audioBase + m.audio;
+        var enviados = {};
+        function registrar(ev){
+          if (enviados[ev]) return; enviados[ev] = true;
+          enviar(m.slug, ev);
+          if (window.asTrack) asTrack(ev === 'play' ? 'play_meditacion' : 'avance_meditacion', { meditacion: m.slug, avance: ev });
+        }
+        audio.addEventListener('play', function(){
+          document.querySelectorAll('audio').forEach(function(x){ if (x !== audio) x.pause(); });
+          registrar('play');
         });
+        audio.addEventListener('timeupdate', function(){
+          if (!audio.duration) return;
+          var p = audio.currentTime / audio.duration;
+          if (p >= 0.25) registrar('25');
+          if (p >= 0.5) registrar('50');
+          if (p >= 0.9) registrar('90');
+        });
+        audio.addEventListener('ended', function(){ registrar('fin'); });
+        card.appendChild(audio);
+
+        var acciones = el('div', 'med-actions');
+        var btn = el('button', 'med-share'); btn.type = 'button';
+        btn.innerHTML = ICONO + '<span>Compartir</span>';
+        btn.addEventListener('click', function(){
+          var url = linkDe(m);
+          var texto = '🧘 ' + m.titulo + ' · meditación de Activismo Sagrado (' + m.duracion + ' min)';
+          enviar(m.slug, 'compartir');
+          if (window.asTrack) asTrack('compartir_meditacion', { meditacion: m.slug });
+          if (navigator.share){
+            navigator.share({ title: m.titulo, text: texto, url: url }).catch(function(){});
+          } else {
+            var listo = function(){ btn.classList.add('ok'); btn.querySelector('span').textContent = 'Link copiado'; setTimeout(function(){ btn.classList.remove('ok'); btn.querySelector('span').textContent = 'Compartir'; }, 2200); };
+            if (navigator.clipboard) navigator.clipboard.writeText(texto + ' ' + url).then(listo, function(){ prompt('Copiá el link:', url); });
+            else prompt('Copiá el link:', url);
+          }
+        });
+        acciones.appendChild(btn);
+        card.appendChild(acciones);
+
+        var det = el('details');
+        if (SOLO) det.open = true;
+        det.appendChild(el('summary', '', 'De qué se trata'));
+        det.appendChild(el('p', '', m.descripcion));
+        card.appendChild(det);
+        return card;
+      }
+
+      fetch('/media/meditaciones/catalogo.json').then(function(r){ return r.json(); }).then(function(cat){
+        var visibles = cat.meditaciones.filter(function(m){ return m.aprobada || EQUIPO; });
+        if (EQUIPO) lista.appendChild(el('div', 'med-banner', 'Modo equipo: se ven también las meditaciones sin aprobar (' + cat.meditaciones.filter(function(m){ return !m.aprobada; }).length + '). El público solo ve las aprobadas.'));
+        if (SOLO){
+          document.querySelector('.med-list').parentNode.classList.add('med-single');
+          var m = visibles.filter(function(x){ return x.slug === SOLO; })[0];
+          if (m){
+            lista.appendChild(tarjeta(m, cat));
+            if (window.asTrack) asTrack('view_meditacion', { meditacion: m.slug });
+          } else {
+            lista.appendChild(el('p', 'med-banner', 'Esta meditación todavía no está publicada.'));
+          }
+          var volver = el('a', 'med-volver', '← Ver todas las meditaciones');
+          volver.href = '/meditaciones' + (EQUIPO ? '?equipo=1' : '');
+          lista.appendChild(volver);
+          return;
+        }
+        visibles.forEach(function(m){ lista.appendChild(tarjeta(m, cat)); });
+        if (window.asTrack) asTrack('view_meditaciones', {});
       });
-      if (window.asTrack) asTrack('view_meditaciones', {});
     })();
   </script>
 </body>

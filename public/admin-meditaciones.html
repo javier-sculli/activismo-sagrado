@@ -108,7 +108,7 @@
       <div class="ad-section">
         <h3>Por meditación</h3>
         <div class="ad-tablewrap"><table class="ad-table">
-          <thead><tr><th>Meditación</th><th>Reproducciones</th><th>Personas</th><th>Llegaron a la mitad</th><th>Terminaron</th><th>Última escucha</th></tr></thead>
+          <thead><tr><th>Meditación</th><th>Reproducciones</th><th>Personas</th><th>Llegaron a la mitad</th><th>Terminaron</th><th>Compartidas</th><th>Última actividad</th></tr></thead>
           <tbody id="por-med"></tbody>
         </table></div>
       </div>
@@ -129,7 +129,7 @@
         </table></div>
       </div>
 
-      <div class="ad-note">"Personas" cuenta navegadores distintos (un id anónimo por navegador): no identifica a nadie, y la misma persona en el celu y en la compu cuenta dos veces. Para saber de dónde vienen, compartí el link con <code>?utm_source=whatsapp</code> (o el nombre del canal).</div>
+      <div class="ad-note">"Personas" cuenta navegadores distintos (un id anónimo por navegador): no identifica a nadie, y la misma persona en el celu y en la compu cuenta dos veces. Los links del botón Compartir llegan como fuente "compartido". Para los recordatorios, compartí el link con <code>?utm_source=whatsapp</code> (o el nombre del canal).</div>
     </div>
   </main>
 
@@ -158,7 +158,7 @@
       var plays = ev.filter(function(e){ return e.evento === 'play'; });
       var fin = ev.filter(function(e){ return e.evento === 'fin' || e.evento === '90'; });
       $('stats').innerHTML = stat('Reproducciones', plays.length) + stat('Personas', unicos(plays))
-        + stat('Escucharon casi todo', unicos(fin)) + stat('Meditaciones escuchadas', Object.keys(agrupar(plays, function(e){ return e.slug; })).length);
+        + stat('Escucharon casi todo', unicos(fin)) + stat('Veces compartidas', ev.filter(function(e){ return e.evento==='compartir'; }).length) + stat('Meditaciones escuchadas', Object.keys(agrupar(plays, function(e){ return e.slug; })).length);
 
       var tb = $('por-med'); tb.innerHTML = '';
       var porMed = agrupar(ev, function(e){ return e.slug; });
@@ -167,9 +167,10 @@
         return { slug: slug, plays: p.length, personas: unicos(p),
           mitad: unicos(l.filter(function(e){ return e.evento==='50'; })),
           fin: unicos(l.filter(function(e){ return e.evento==='90' || e.evento==='fin'; })),
+          comp: l.filter(function(e){ return e.evento==='compartir'; }).length,
           ultima: l[0].created_at };
-      }).sort(function(a,b){ return b.plays - a.plays; }).forEach(function(r){
-        fila(tb, [td(titulos[r.slug] || r.slug), td(r.plays,'num'), td(r.personas,'num'), td(r.mitad,'num'), td(r.fin,'num'), td(fmt(r.ultima))]);
+      }).sort(function(a,b){ return (b.plays - a.plays) || (b.comp - a.comp); }).forEach(function(r){
+        fila(tb, [td(titulos[r.slug] || r.slug), td(r.plays,'num'), td(r.personas,'num'), td(r.mitad,'num'), td(r.fin,'num'), td(r.comp,'num'), td(fmt(r.ultima))]);
       });
       if (!tb.children.length) fila(tb, [td('Todavía no hay escuchas en este período.')]);
 

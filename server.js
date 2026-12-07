@@ -446,7 +446,7 @@ const MED_CATALOGO = (() => {
   try { return require('./public/media/meditaciones/catalogo.json').meditaciones.map(m => m.slug); }
   catch (e) { return []; }
 })();
-const MED_EVENTOS = ['play', '25', '50', '90', 'fin'];
+const MED_EVENTOS = ['play', '25', '50', '90', 'fin', 'compartir'];
 const corto = (v, n) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, n) : null);
 
 app.post('/api/meditacion-evento', express.json({ type: '*/*', limit: '2kb' }), async (req, res) => {
@@ -478,6 +478,34 @@ app.get('/api/admin/meditaciones', async (req, res) => {
     .limit(20000);
   if (error) return res.status(500).json({ error: error.message });
   res.json({ eventos: data || [] });
+});
+
+// --- Meditaciones: URL propia por meditación (/meditaciones/<slug>) ---
+//   Sirve la misma página, con título, descripción y vista previa (og:) de esa meditación,
+//   para que el link compartido por WhatsApp muestre de qué se trata.
+const escHtml = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+app.get('/meditaciones/', (req, res, next) => {
+  if (req.path !== '/meditaciones/') return next();
+  const q = req.originalUrl.indexOf('?');
+  res.redirect(301, '/meditaciones' + (q >= 0 ? req.originalUrl.slice(q) : ''));
+});
+app.get('/meditaciones/:slug', (req, res, next) => {
+  let cat;
+  try { cat = JSON.parse(require('fs').readFileSync(path.join(__dirname, 'public/media/meditaciones/catalogo.json'), 'utf8')); }
+  catch (e) { return next(); }
+  const m = (cat.meditaciones || []).find((x) => x.slug === req.params.slug);
+  if (!m) return res.redirect('/meditaciones');
+  let html = require('fs').readFileSync(path.join(__dirname, 'public/meditaciones.html'), 'utf8');
+  const titulo = `${m.titulo} — Meditaciones de Activismo Sagrado`;
+  const desc = m.descripcion.length > 200 ? m.descripcion.slice(0, 197).replace(/\s+\S*$/, '') + '…' : m.descripcion;
+  const url = `https://www.activismosagrado.org/meditaciones/${m.slug}`;
+  html = html
+    .replace(/<title>[^<]*<\/title>/, `<title>${escHtml(titulo)}</title>`)
+    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escHtml(desc)}">`)
+    .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${escHtml(m.titulo + ' · ' + m.duracion + ' min')}">`)
+    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${escHtml(desc)}">`)
+    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}">`);
+  res.set('Cache-Control', 'no-cache').type('html').send(html);
 });
 
 // --- Health check ---

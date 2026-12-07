@@ -9,7 +9,8 @@
    "paraCuando": "En un cierre de etapa o en un duelo",
    "trabaja": "ciclos, desapego, duelo",
    "duracion": "18:23",
-   "audio": "2026-11-02.mp3"
+   "audio": "2026-11-02.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-10-26",
@@ -19,7 +20,8 @@
    "paraCuando": "Cuando te sentís aislado o aislada",
    "trabaja": "conexión, amor incondicional, pertenencia",
    "duracion": "21:11",
-   "audio": "2026-10-26.mp3"
+   "audio": "2026-10-26.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-10-05",
@@ -29,7 +31,8 @@
    "paraCuando": "Cuando estás atravesando algo que te rompe",
    "trabaja": "amor propio, gratitud, intuición",
    "duracion": "17:07",
-   "audio": "2026-10-05.mp3"
+   "audio": "2026-10-05.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-09-28",
@@ -39,7 +42,8 @@
    "paraCuando": "En un duelo o en un momento de dolor",
    "trabaja": "duelo, aceptación, transformación",
    "duracion": "17:48",
-   "audio": "2026-09-28.mp3"
+   "audio": "2026-09-28.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-09-14",
@@ -49,7 +53,8 @@
    "paraCuando": "Cuando estás peleando con lo que te pasa",
    "trabaja": "aceptación, plenitud, amor",
    "duracion": "16:37",
-   "audio": "2026-09-14.mp3"
+   "audio": "2026-09-14.mp3",
+   "aprobada": true
   },
   {
    "fecha": "2026-09-07",
@@ -59,7 +64,8 @@
    "paraCuando": "Un lunes a la mañana",
    "trabaja": "gratitud, suficiencia, coherencia",
    "duracion": "14:44",
-   "audio": "2026-09-07.mp3"
+   "audio": "2026-09-07.mp3",
+   "aprobada": true
   },
   {
    "fecha": "2026-08-31",
@@ -69,7 +75,8 @@
    "paraCuando": "Cuando te sentís desconectado o desconectada",
    "trabaja": "conexión, coherencia, gratitud",
    "duracion": "17:20",
-   "audio": "2026-08-31.mp3"
+   "audio": "2026-08-31.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-08-24",
@@ -79,7 +86,8 @@
    "paraCuando": "Cuando algo no llega y te gana la ansiedad",
    "trabaja": "paciencia, presencia, autocompasión",
    "duracion": "18:08",
-   "audio": "2026-08-24.mp3"
+   "audio": "2026-08-24.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-08-17",
@@ -89,7 +97,8 @@
    "paraCuando": "Antes de una decisión o de una conversación importante",
    "trabaja": "presencia, decisión consciente, cuerpo",
    "duracion": "16:54",
-   "audio": "2026-08-17.mp3"
+   "audio": "2026-08-17.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-08-10",
@@ -99,7 +108,8 @@
    "paraCuando": "Para arrancar el día con algo concreto para hacer",
    "trabaja": "energía, intención, acción",
    "duracion": "15:07",
-   "audio": "2026-08-10.mp3"
+   "audio": "2026-08-10.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-08-03",
@@ -109,7 +119,8 @@
    "paraCuando": "Cuando necesitás sentirte sostenida o sostenido",
    "trabaja": "arraigo, conexión con la tierra, gratitud",
    "duracion": "14:59",
-   "audio": "2026-08-03.mp3"
+   "audio": "2026-08-03.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-07-27",
@@ -119,7 +130,8 @@
    "paraCuando": "Cuando estás en un laberinto y no sabés para dónde ir",
    "trabaja": "intuición, confianza, gratitud",
    "duracion": "19:13",
-   "audio": "2026-07-27.mp3"
+   "audio": "2026-07-27.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-07-20",
@@ -129,7 +141,8 @@
    "paraCuando": "Cuando sentís que vas a estar en paz recién cuando algo se resuelva",
    "trabaja": "presencia, paz, poder personal",
    "duracion": "15:12",
-   "audio": "2026-07-20.mp3"
+   "audio": "2026-07-20.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-07-13",
@@ -139,7 +152,8 @@
    "paraCuando": "Cuando estás disperso o dispersa",
    "trabaja": "atención, entrega, amor",
    "duracion": "16:46",
-   "audio": "2026-07-13.mp3"
+   "audio": "2026-07-13.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-07-06",
@@ -149,7 +163,8 @@
    "paraCuando": "Cuando tenés una decisión dando vueltas",
    "trabaja": "escucha corporal, intuición, calma",
    "duracion": "17:37",
-   "audio": "2026-07-06.mp3"
+   "audio": "2026-07-06.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-06-29",
@@ -159,7 +174,8 @@
    "paraCuando": "Cuando te cuesta soltar el control",
    "trabaja": "confianza, compasión, suficiencia",
    "duracion": "18:06",
-   "audio": "2026-06-29.mp3"
+   "audio": "2026-06-29.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-06-22",
@@ -169,7 +185,8 @@
    "paraCuando": "Cuando algo te desafía y no le encontrás sentido",
    "trabaja": "aceptación, confianza, pertenencia",
    "duracion": "15:16",
-   "audio": "2026-06-22.mp3"
+   "audio": "2026-06-22.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-06-15",
@@ -179,7 +196,8 @@
    "paraCuando": "En invierno, o en una etapa de bajar el ritmo",
    "trabaja": "ciclos, descanso, autocuidado",
    "duracion": "15:59",
-   "audio": "2026-06-15.mp3"
+   "audio": "2026-06-15.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-06-08",
@@ -189,7 +207,8 @@
    "paraCuando": "Frente a la incertidumbre, o cuando se cae algo que te sostenía",
    "trabaja": "poder personal, confianza, amor propio",
    "duracion": "18:34",
-   "audio": "2026-06-08.mp3"
+   "audio": "2026-06-08.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-05-25",
@@ -199,7 +218,8 @@
    "paraCuando": "En una semana difícil, o cuando te estás exigiendo de más",
    "trabaja": "autocompasión, aceptación, vínculos",
    "duracion": "18:03",
-   "audio": "2026-05-25.mp3"
+   "audio": "2026-05-25.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-05-11",
@@ -209,7 +229,8 @@
    "paraCuando": "A la mañana, antes de arrancar el día, o cuando sientas que estás en modo alerta",
    "trabaja": "presencia, sensación de pertenencia, gratitud, intención",
    "duracion": "18:03",
-   "audio": "2026-05-11.mp3"
+   "audio": "2026-05-11.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-05-04",
@@ -219,7 +240,8 @@
    "paraCuando": "En otoño, o cuando la cabeza no para",
    "trabaja": "atención, calma, soltar",
    "duracion": "22:10",
-   "audio": "2026-05-04.mp3"
+   "audio": "2026-05-04.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-04-27",
@@ -229,7 +251,8 @@
    "paraCuando": "Cuando te sentís lleno de ruido o dudás de tu capacidad",
    "trabaja": "presencia, intuición, confianza en lo que podés crear",
    "duracion": "17:07",
-   "audio": "2026-04-27.mp3"
+   "audio": "2026-04-27.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-04-20",
@@ -239,7 +262,8 @@
    "paraCuando": "Un lunes a la mañana, antes de entrar a trabajar",
    "trabaja": "gratitud, emociones, vínculo con el trabajo y el dinero",
    "duracion": "19:01",
-   "audio": "2026-04-20.mp3"
+   "audio": "2026-04-20.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-04-13",
@@ -249,7 +273,8 @@
    "paraCuando": "Cuando una emoción te está arrastrando",
    "trabaja": "emociones, observación, conexión con la naturaleza",
    "duracion": "16:44",
-   "audio": "2026-04-13.mp3"
+   "audio": "2026-04-13.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-04-06",
@@ -259,7 +284,8 @@
    "paraCuando": "Para empezar la semana, o cuando te sentís sola o solo",
    "trabaja": "unidad, pertenencia, emociones (las aguas internas)",
    "duracion": "15:15",
-   "audio": "2026-04-06.mp3"
+   "audio": "2026-04-06.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-03-02",
@@ -269,7 +295,8 @@
    "paraCuando": "Cuando estás acelerado o ansiosa y necesitás bajar un cambio antes de arrancar",
    "trabaja": "respiración consciente, calma, foco",
    "duracion": "15:34",
-   "audio": "2026-03-02.mp3"
+   "audio": "2026-03-02.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-02-23",
@@ -279,7 +306,8 @@
    "paraCuando": "Cuando necesitás confianza en el rumbo aunque no lo veas claro",
    "trabaja": "fe, confianza, frecuencia, intención",
    "duracion": "14:19",
-   "audio": "2026-02-23.mp3"
+   "audio": "2026-02-23.mp3",
+   "aprobada": false
   },
   {
    "fecha": "2026-02-16",
@@ -289,7 +317,8 @@
    "paraCuando": "Cuando te sentís atrapado en un rol o en una sola forma de verte",
    "trabaja": "desidentificación, mirada compasiva, conexión con la red",
    "duracion": "16:16",
-   "audio": "2026-02-16.mp3"
+   "audio": "2026-02-16.mp3",
+   "aprobada": false
   }
  ]
 }
