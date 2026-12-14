@@ -49,7 +49,7 @@ const TALLERES = {
   },
   'cosecha-y-semilla': {
     titulo: 'Cosecha y semilla',
-    precios: { accesible: 5000, sugerido: 20000 },
+    precios: { accesible: 5000, sugerido: 20000, abundante: 40000 },
   },
 };
 const TALLER_SLUG_DEFAULT = 'taller-ia-la-post-humanidad';
