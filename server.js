@@ -47,6 +47,10 @@ const TALLERES = {
     precios: { accesible: 60000, sugerido: 90000, abundante: 120000 },
     agotado: true, // cupos completos: no se aceptan más inscripciones
   },
+  'cosecha-y-semilla': {
+    titulo: 'Cosecha y semilla',
+    precios: { accesible: 5000, sugerido: 20000 },
+  },
 };
 const TALLER_SLUG_DEFAULT = 'taller-ia-la-post-humanidad';
 const TALLER_MIN_APORTE = 1000;
